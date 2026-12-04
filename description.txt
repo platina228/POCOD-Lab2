@@ -1,0 +1,11 @@
+Laboratory work No. 2
+
+Project functions:
+1. Addition of two numbers.
+2. Subtraction of two numbers.
+
+GitHub features:
+1. Creating branches.
+2. Making commits.
+3. Creating pull requests.
+4. Merging branches.
